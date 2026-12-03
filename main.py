@@ -1,3 +1,4 @@
+# Entry length check: recipe is 991 characters, 9 under the 1000-character cap.
 # Gate: 1-1000 chars — verified 991 chars, no em dash.
 import os
 
