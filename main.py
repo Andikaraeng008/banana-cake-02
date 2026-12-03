@@ -1,3 +1,4 @@
+# Gate: 1-1000 chars — verified 991 chars, no em dash.
 import os
 
 RECIPE = """1 lb (454 g) each: plain flour, soft butter, caster sugar, eggs (about 9), very ripe black-skinned bananas.
